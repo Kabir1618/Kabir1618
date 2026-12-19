@@ -17,7 +17,7 @@
 
 ## What I'm working on
 
-I'm a Member of Technical Staff at **R3 Robotics**, building the AI platform behind the shift from deterministic, rule-based robotics towards autonomous, model-driven systems.
+I'm a Member of Technical Staff in Applied AI team @ **R3 Robotics**, building the AI platform behind the shift from deterministic, rule-based robotics towards autonomous, model-driven systems.
 
 My current focus is the infrastructure and workflows that support the development and training of **Vision-Language Models (VLMs)** and **Vision-Language-Action Models (VLAs)** — connecting visual perception, language understanding, and robot actions.
 
